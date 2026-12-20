@@ -100,7 +100,7 @@ Follow these steps to install and run Jarvis on your computer.
 Open your terminal and execute:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Jarvis-Voice-Assistant.git
+git clone https://github.com/madan9876/Jarvis-Voice-Assistant.git
 ```
 
 Navigate to the project directory:
